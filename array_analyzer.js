@@ -10,7 +10,7 @@ function analyzeNumbers() {
     let positiveCount = 0;
     let negativeCount = 0;
     let zeroCount = 0;
-// тяжело пришлось помогать лучшему помошнику ГУГЛЕ :)
+
     for (let i = 0; i < NumbersArray.length; i++) {
         let currentNumbers = NumbersArray[i];
         
